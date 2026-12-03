@@ -1,16 +1,16 @@
-# Graph Report - chore-78-register-walls  (2026-11-10)
+# Graph Report - climb  (2026-12-03)
 
 ## Corpus Check
-- 106 files · ~53,155 words
+- 107 files · ~53,337 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 968 nodes · 1895 edges · 53 communities (42 shown, 11 thin omitted)
+- 972 nodes · 1898 edges · 60 communities (48 shown, 12 thin omitted)
 - Extraction: 76% EXTRACTED · 24% INFERRED · 0% AMBIGUOUS · INFERRED: 463 edges (avg confidence: 0.76)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `cc28e26f`
+- Built from commit: `28355efd`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -58,6 +58,9 @@
 - run
 - test_labelling_compose.py
 - __init__.py
+- Detection
+- colour_detections
+- ClassStats
 - group.py
 - main
 - group_routes
@@ -66,7 +69,11 @@
 - build_space.py
 - 2026-11-10
 - evaluate
+- test_colour_tape.py
+- resolve_weights
 - imageio.py
+- test_detection_metrics.py
+- 2026-12-03
 
 ## God Nodes (most connected - your core abstractions)
 1. `Detection` - 47 edges
@@ -89,13 +96,13 @@
   colour/classify_rules.py → src/climb_beta/config.py
 - `main()` --calls--> `CropClassifier`  [INFERRED]
   colour/eval_colour.py → src/climb_beta/colour/classifier.py
-- `main()` --calls--> `extract_crop()`  [INFERRED]
-  colour/eval_colour.py → src/climb_beta/colour/crops.py
+- `main()` --calls--> `classify_hold()`  [INFERRED]
+  colour/eval_colour.py → src/climb_beta/colour/rules.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (53 total, 11 thin omitted)
+## Communities (60 total, 12 thin omitted)
 
 ### Community 0 - "parse_colour_config"
 Cohesion: 0.07
@@ -162,8 +169,8 @@ Cohesion: 0.40
 Nodes (4): 2026-11-08: Phase 1 code-complete; waiting on data, Blocked on the owner, Progress, Then, in order
 
 ### Community 21 - "chalk"
-Cohesion: 0.07
-Nodes (56): Image, slice, apply_gains(), grey_world(), grey_world_gains(), ImageBGR, Mask, Grey-world white balance.  The grey-world assumption says the average of a scene (+48 more)
+Cohesion: 0.05
+Nodes (77): bool_, Image, slice, classify_hold(), classify_pixels(), ColourResult, _first_in_family(), hold_pixels() (+69 more)
 
 ### Community 22 - "2026-11-08.md"
 Cohesion: 0.06
@@ -171,7 +178,7 @@ Nodes (34): 2026-11-08, Add Basecamp photo layout and split-by-wall (#13), Add c
 
 ### Community 23 - "masks.py"
 Cohesion: 0.09
-Nodes (32): _bbox(), denormalise(), dilate(), distance_to(), edge_ring(), erode(), iou_matrix(), _kernel() (+24 more)
+Nodes (34): _bbox(), denormalise(), dilate(), distance_to(), edge_ring(), erode(), iou_matrix(), _kernel() (+26 more)
 
 ### Community 24 - "test_masks.py"
 Cohesion: 0.21
@@ -191,55 +198,67 @@ Nodes (25): load_train_config(), merge_datasets(), parse_train_config(), Any, Pa
 
 ### Community 30 - "convert_export"
 Cohesion: 0.05
-Nodes (63): BoxesXYXY, main(), Counter, best_polygon(), BoxOnly, ConversionReport, convert_export(), convert_split() (+55 more)
+Nodes (65): BoxesXYXY, main(), Counter, best_polygon(), BoxOnly, ConversionReport, convert_export(), convert_split() (+57 more)
 
 ### Community 31 - "sam_masks.py"
 Cohesion: 0.14
 Nodes (22): main(), Push/pull data/basecamp/{raw,labels,exports} to/from a PRIVATE Hugging Face data, _api(), ensure_private(), HFSyncError, pull(), push(), Any (+14 more)
 
 ### Community 32 - "convert_ls_export"
-Cohesion: 0.06
-Nodes (38): colour_detections(), ImageBGR, ndarray, Colour holds and tape in a photo: wall-referenced white balance, then the rules., Pixels outside every detection: the wall, used as the white-balance reference., Set `.colour`/`.colour_conf` on every detection of a coloured class (in place)., wall_mask(), ImageBGR (+30 more)
+Cohesion: 0.19
+Nodes (8): DetectionAccumulator, DetectionReport, ImageMatch, match_masks(), Detection metrics on masks: greedy IoU matching, recall, VOC all-point AP50.  Ex, Feed (predictions, ground truth) image by image; read the report at the end., Matching for one image and one class., Greedy matching: highest-scoring prediction first, to its best unmatched GT.
 
 ### Community 34 - "detect.py"
-Cohesion: 0.15
-Nodes (14): Detector, ArrayLike, Path, Run the YOLO11-seg detector and return full-resolution `Detection` masks.  Ultra, Build Detections from per-instance pixel polygons (original image coords)., A local path, or `hf://<user>/<repo>/<file>` downloaded from the HF Hub., Ultralytics YOLO11-seg wrapper (needs the `ml` extra)., resolve_weights() (+6 more)
+Cohesion: 0.18
+Nodes (9): Detector, ArrayLike, ImageBGR, Build Detections from per-instance pixel polygons (original image coords)., Ultralytics YOLO11-seg wrapper (needs the `ml` extra)., results_to_detections(), test_detector_smoke(), test_results_to_detections_empty() (+1 more)
 
 ### Community 35 - "Runbook: labelling Basecamp photos"
 Cohesion: 0.20
 Nodes (9): 0. Prerequisites, 1. Put photos in place, 2. Start, 3. Create the project, 4. Label (per photo), 5. Export → training data, Runbook: labelling Basecamp photos, Stop / reset (+1 more)
 
 ### Community 36 - "test_train_detector.py"
-Cohesion: 0.38
-Nodes (7): load_route_config(), Path, RouteConfig, Path, test_config_loading_and_validation(), test_finish_top_frac_validated(), test_shared_config_validated()
+Cohesion: 0.16
+Nodes (11): FakeClassifier, ImageBGR, Test doubles for the detector and the crop classifier., A 600x800 wall: a 5-hold red route with start tape, a 4-hold blue route, warm li, wall_scene(), test_handle_edge_cases(), Path, test_classifier_method_overrides_rules() (+3 more)
 
 ### Community 39 - "_dataset"
-Cohesion: 0.22
-Nodes (12): _as_json(), main(), Any, Print a per-colour confusion matrix for the rules and (optionally) the classifie, _acc(), colour_report(), ColourReport, format_report() (+4 more)
+Cohesion: 0.08
+Nodes (41): _as_json(), main(), Any, Print a per-colour confusion matrix for the rules and (optionally) the classifie, main(), Find the route of a chosen colour in a wall photo (detector + colour + route)., CropRecord, extract_crop() (+33 more)
 
 ### Community 40 - "preprocess"
-Cohesion: 0.06
-Nodes (52): augment(), load_split(), main(), Any, Path, Train the hold-colour crop classifier (timm MobileNetV3-Large or ResNet18).  Usa, Flips, 90-degree rotations and mild brightness. No hue/saturation changes., build_model() (+44 more)
+Cohesion: 0.11
+Nodes (21): augment(), load_split(), main(), Any, Path, Train the hold-colour crop classifier (timm MobileNetV3-Large or ResNet18).  Usa, Flips, 90-degree rotations and mild brightness. No hue/saturation changes., build_model() (+13 more)
 
 ### Community 41 - "run"
-Cohesion: 0.11
-Nodes (30): bool_, classify_hold(), classify_pixels(), ColourResult, _first_in_family(), hold_pixels(), HoldPixels, pixel_labels() (+22 more)
+Cohesion: 0.17
+Nodes (9): build_ui(), Any, climb-beta demo: upload a wall photo, pick a colour, see that route highlighted., default_detector_factory(), Logic behind the Gradio demo: photo + colour -> highlighted route + summary.  Ke, Run the YOLO11-seg detector and return full-resolution `Detection` masks.  Ultra, Photo -> detections -> hold colours -> routes, in one call.  detector (colour-bl, MonkeyPatch (+1 more)
+
+### Community 44 - "Detection"
+Cohesion: 0.18
+Nodes (8): Detection, Core data types shared by detector, colour, route, eval and app., One detector instance: a mask and a class (hold, volume or tape)., (x, y) centroid of the mask in pixels., (x0, y0, x1, y1), inclusive-exclusive., test_detection_geometry(), test_empty_detection_is_safe(), test_imageio_roundtrip_and_missing()
+
+### Community 45 - "colour_detections"
+Cohesion: 0.32
+Nodes (7): colour_detections(), ImageBGR, ndarray, Colour holds and tape in a photo: wall-referenced white balance, then the rules., Pixels outside every detection: the wall, used as the white-balance reference., Set `.colour`/`.colour_conf` on every detection of a coloured class (in place)., wall_mask()
+
+### Community 46 - "ClassStats"
+Cohesion: 0.29
+Nodes (4): average_precision(), ClassStats, VOC all-point interpolated AP (area under the monotone precision-recall curve)., test_ap_hand_computed()
 
 ### Community 47 - "group.py"
-Cohesion: 0.22
+Cohesion: 0.20
 Nodes (10): RGB, _downscale(), draw_route(), hex_to_bgr(), ImageBGR, Draw a chosen route on the photo: everything else dimmed, route holds outlined,, Return a copy with the route highlighted. With no route, the whole photo is dimm, test_hex_to_bgr() (+2 more)
 
 ### Community 48 - "main"
-Cohesion: 0.13
-Nodes (16): build_ui(), Any, climb-beta demo: upload a wall photo, pick a colour, see that route highlighted., default_detector_factory(), DemoService, Logic behind the Gradio demo: photo + colour -> highlighted route + summary., Grade picker options: "any", then the grade circuits easiest first., _no_weights() (+8 more)
+Cohesion: 0.24
+Nodes (8): DemoService, Grade picker options: "any", then the grade circuits easiest first., _no_weights(), Path, test_build_space_folder(), test_handle_highlights_route_and_summarises(), test_handle_without_weights_explains(), test_ui_builds()
 
 ### Community 49 - "group_routes"
 Cohesion: 0.09
-Nodes (29): ModuleType, load_routes_gt(), Load and validate routes.yaml.      Entries: {image: <file name in the test sp, FakeDetector, ImageBGR, Mask, Returns fixed masks, as a perfect colour-blind detector would., load_script() (+21 more)
+Nodes (32): ModuleType, load_routes_gt(), Load and validate routes.yaml.      Entries: {image: <file name in the test spli, FakeDetector, Mask, Returns fixed masks, as a perfect colour-blind detector would., load_script(), Load a top-level CLI script (e.g. colour/classify_rules.py) as a module for test (+24 more)
 
 ### Community 50 - "RouteConfig"
 Cohesion: 0.07
-Nodes (58): _attach_shared_starts(), _bbox(), _box_gap(), _centre(), _gap(), group_routes(), _nearby_shared(), Mask (+50 more)
+Nodes (64): _attach_shared_starts(), _bbox(), _box_gap(), _centre(), _gap(), group_routes(), load_route_config(), _nearby_shared() (+56 more)
 
 ### Community 51 - "Runbook: deploy the demo to Hugging Face Spaces"
 Cohesion: 0.33
@@ -254,26 +273,38 @@ Cohesion: 0.22
 Nodes (8): 2026-11-10, Colour tape diamonds as the route grade (#79), Group routes by hold colour plus diamond grade (#81), Label and export tape diamond colour (#90), Let grey and black holds join any route (#82), Mark start and finish holds from diamond tape (#80), Registered the first four Basecamp walls (#78), Score only complete routes keyed by hold colour and grade (#83)
 
 ### Community 54 - "evaluate"
-Cohesion: 0.14
-Nodes (16): DetectorLike, Protocol, check_no_wall_leakage(), evaluate(), ExitReport, LeakageError, Any, ColourMethod (+8 more)
+Cohesion: 0.18
+Nodes (12): check_no_wall_leakage(), evaluate(), ExitReport, LeakageError, Any, ColourMethod, Mask, Path (+4 more)
+
+### Community 55 - "test_colour_tape.py"
+Cohesion: 0.38
+Nodes (6): _diamond(), Mask, ndarray, Tape diamonds get a colour too: at Basecamp it's the route's grade circuit., test_diamond_gets_its_circuit_colour(), test_volumes_stay_uncoloured()
+
+### Community 56 - "resolve_weights"
+Cohesion: 0.40
+Nodes (5): Path, A local path, or `hf://<user>/<repo>/<file>` downloaded from the HF Hub., resolve_weights(), Path, test_resolve_weights()
 
 ### Community 57 - "imageio.py"
-Cohesion: 0.12
-Nodes (14): main(), Find the route of a chosen colour in a wall photo (detector + colour + route)., PipelineResult, Any, ColourMethod, ImageBGR, Photo -> detections -> hold colours -> routes, in one call.  detector (colour-, JSON summary. `grade` picks each colour's named route among that grade only. (+6 more)
+Cohesion: 0.18
+Nodes (12): DetectorLike, Protocol, ClassifierLike, PipelineResult, Any, ColourMethod, ImageBGR, Protocol (+4 more)
+
+### Community 58 - "test_detection_metrics.py"
+Cohesion: 0.70
+Nodes (4): box(), test_accumulator_recall_map_and_class_separation(), test_greedy_matching_highest_score_wins(), test_iou_threshold()
 
 ## Knowledge Gaps
-- **128 isolated node(s):** `climb-beta`, `Tech stack`, `Conventions`, `Git workflow (required)`, `Issues, PRs and CI (required)` (+123 more)
+- **129 isolated node(s):** `climb-beta`, `Tech stack`, `Conventions`, `Git workflow (required)`, `Issues, PRs and CI (required)` (+124 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **11 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **12 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Detection` connect `convert_ls_export` to `detect.py`, `test_train_detector.py`, `group.py`, `group_routes`, `RouteConfig`, `evaluate`, `imageio.py`, `convert_export`?**
+- **Why does `Detection` connect `Detection` to `convert_ls_export`, `detect.py`, `test_train_detector.py`, `colour_detections`, `ClassStats`, `group.py`, `group_routes`, `RouteConfig`, `test_colour_tape.py`, `imageio.py`, `test_detection_metrics.py`, `convert_export`?**
   _High betweenness centrality (0.081) - this node is a cross-community bridge._
-- **Why does `evaluate()` connect `evaluate` to `parse_colour_config`, `convert_ls_export`, `test_train_detector.py`, `_dataset`, `preprocess`, `run`, `group_routes`, `chalk`, `masks.py`, `imageio.py`, `convert_export`?**
-  _High betweenness centrality (0.043) - this node is a cross-community bridge._
-- **Why does `ColourConfig` connect `run` to `convert_ls_export`, `parse_colour_config`, `Detection`, `main`, `evaluate`, `imageio.py`?**
+- **Why does `evaluate()` connect `evaluate` to `parse_colour_config`, `convert_ls_export`, `_dataset`, `group_routes`, `chalk`, `masks.py`, `imageio.py`, `convert_export`?**
+  _High betweenness centrality (0.042) - this node is a cross-community bridge._
+- **Why does `ColourConfig` connect `chalk` to `parse_colour_config`, `Detection`, `colour_detections`, `main`, `evaluate`, `imageio.py`?**
   _High betweenness centrality (0.036) - this node is a cross-community bridge._
 - **Are the 19 inferred relationships involving `Detection` (e.g. with `YoloInstance` and `Detector`) actually correct?**
   _`Detection` has 19 INFERRED edges - model-reasoned connections that need verification._

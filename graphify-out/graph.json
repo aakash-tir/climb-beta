@@ -264,8 +264,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_app",
-      "community": 48,
-      "community_name": "main",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "app.py"
     },
     {
@@ -275,8 +275,8 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "app_app_build_ui",
-      "community": 48,
-      "community_name": "main",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "build_ui()"
     },
     {
@@ -286,8 +286,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_app_py_any",
-      "community": 48,
-      "community_name": "main",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "any"
     },
     {
@@ -297,8 +297,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_app_rationale_1",
-      "community": 48,
-      "community_name": "main",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "climb-beta demo: upload a wall photo, pick a colour, see that route highlighted."
     },
     {
@@ -861,8 +861,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "route_find_route",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "find_route.py"
     },
     {
@@ -872,8 +872,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "route_find_route_main",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "main()"
     },
     {
@@ -883,8 +883,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "route_find_route_rationale_1",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "find the route of a chosen colour in a wall photo (detector + colour + route)."
     },
     {
@@ -938,8 +938,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_colour_batch",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 45,
+      "community_name": "colour_detections",
       "norm_label": "batch.py"
     },
     {
@@ -949,8 +949,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_climb_beta_colour_batch_wall_mask",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 45,
+      "community_name": "colour_detections",
       "norm_label": "wall_mask()"
     },
     {
@@ -960,8 +960,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_colour_batch_py_imagebgr",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 45,
+      "community_name": "colour_detections",
       "norm_label": "imagebgr"
     },
     {
@@ -971,8 +971,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_colour_batch_py_ndarray",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 45,
+      "community_name": "colour_detections",
       "norm_label": "ndarray"
     },
     {
@@ -982,8 +982,8 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "src_climb_beta_colour_batch_colour_detections",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 45,
+      "community_name": "colour_detections",
       "norm_label": "colour_detections()"
     },
     {
@@ -993,8 +993,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_colour_batch_rationale_1",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 45,
+      "community_name": "colour_detections",
       "norm_label": "colour holds and tape in a photo: wall-referenced white balance, then the rules."
     },
     {
@@ -1004,8 +1004,8 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_climb_beta_colour_batch_rationale_20",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 45,
+      "community_name": "colour_detections",
       "norm_label": "pixels outside every detection: the wall, used as the white-balance reference."
     },
     {
@@ -1015,8 +1015,8 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "src_climb_beta_colour_batch_rationale_33",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 45,
+      "community_name": "colour_detections",
       "norm_label": "set `.colour`/`.colour_conf` on every detection of a coloured class (in place)."
     },
     {
@@ -1235,8 +1235,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "crops.py"
     },
     {
@@ -1246,8 +1246,8 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_extract_crop",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "extract_crop()"
     },
     {
@@ -1257,8 +1257,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_py_imagebgr",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "imagebgr"
     },
     {
@@ -1268,8 +1268,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_py_mask",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "mask"
     },
     {
@@ -1279,8 +1279,8 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_croprecord",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "croprecord"
     },
     {
@@ -1290,8 +1290,8 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_labelledhold",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "labelledhold"
     },
     {
@@ -1301,8 +1301,8 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_iter_labelled_holds",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "iter_labelled_holds()"
     },
     {
@@ -1312,8 +1312,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_py_path",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "path"
     },
     {
@@ -1323,8 +1323,8 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_iter_hold_crops",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "iter_hold_crops()"
     },
     {
@@ -1334,8 +1334,8 @@
       "source_location": "L108",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_write_crops",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "write_crops()"
     },
     {
@@ -1345,8 +1345,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_rationale_1",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "square, background-masked crops of single holds for the colour classifier.  ever"
     },
     {
@@ -1356,8 +1356,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_rationale_28",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "square crop centred on the mask's bbox, padded by `pad`, resized to `size`."
     },
     {
@@ -1367,8 +1367,8 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_rationale_67",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "every labelled hold (with a colour) in a yolo-seg dataset split with sidecars."
     },
     {
@@ -1378,8 +1378,8 @@
       "source_location": "L103",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_rationale_103",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "crops of every labelled hold in a yolo-seg dataset split with colour sidecars."
     },
     {
@@ -1389,8 +1389,8 @@
       "source_location": "L111",
       "_origin": "ast",
       "id": "src_climb_beta_colour_crops_rationale_111",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "imagefolder tree out/<split>/<colour>/<image>__<idx>.png plus out/index.csv."
     },
     {
@@ -1400,8 +1400,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "rules.py"
     },
     {
@@ -1411,8 +1411,8 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_colourresult",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "colourresult"
     },
     {
@@ -1422,8 +1422,8 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_holdpixels",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "holdpixels"
     },
     {
@@ -1433,8 +1433,8 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_holdpixels_n",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": ".n()"
     },
     {
@@ -1444,8 +1444,8 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_hold_pixels",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "hold_pixels()"
     },
     {
@@ -1455,8 +1455,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_py_imagebgr",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "imagebgr"
     },
     {
@@ -1466,8 +1466,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_py_mask",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "mask"
     },
     {
@@ -1477,8 +1477,8 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_pixel_labels",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "pixel_labels()"
     },
     {
@@ -1488,8 +1488,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "u8",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "u8"
     },
     {
@@ -1499,8 +1499,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_py_ndarray",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "ndarray"
     },
     {
@@ -1510,8 +1510,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "str",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "str_"
     },
     {
@@ -1521,8 +1521,8 @@
       "source_location": "L84",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_first_in_family",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "_first_in_family()"
     },
     {
@@ -1532,8 +1532,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "bool",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "bool_"
     },
     {
@@ -1543,8 +1543,8 @@
       "source_location": "L98",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_split_pink_red",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "split_pink_red()"
     },
     {
@@ -1554,8 +1554,8 @@
       "source_location": "L122",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_vote",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "_vote()"
     },
     {
@@ -1565,8 +1565,8 @@
       "source_location": "L134",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_classify_pixels",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "classify_pixels()"
     },
     {
@@ -1576,8 +1576,8 @@
       "source_location": "L165",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_classify_hold",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "classify_hold()"
     },
     {
@@ -1587,8 +1587,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_rationale_1",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "rule-based hold colour from the pixels inside a mask.  pipeline for one hold (al"
     },
     {
@@ -1598,8 +1598,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_rationale_44",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "hsv and lab values of the pixels inside one mask, plus the chalk flag."
     },
     {
@@ -1609,8 +1609,8 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_rationale_65",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "one label per pixel: a chromatic family name, or black / grey / white."
     },
     {
@@ -1620,8 +1620,8 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_rationale_101",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "red vs pink from pigment saturation and lightness, not hue.      chalk and glare"
     },
     {
@@ -1631,8 +1631,8 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_rationale_135",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "colour of one hold from its pixels."
     },
     {
@@ -1642,8 +1642,8 @@
       "source_location": "L166",
       "_origin": "ast",
       "id": "src_climb_beta_colour_rules_rationale_166",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "colour of the hold under `mask` in a (white-balanced) bgr image.      white rule"
     },
     {
@@ -1796,8 +1796,8 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "src_climb_beta_config_colourconfig",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "colourconfig"
     },
     {
@@ -1807,8 +1807,8 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "src_climb_beta_config_colourconfig_names",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": ".names()"
     },
     {
@@ -1818,8 +1818,8 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "src_climb_beta_config_colourconfig_by_family",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": ".by_family()"
     },
     {
@@ -1829,8 +1829,8 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "src_climb_beta_config_colourconfig_has",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": ".has()"
     },
     {
@@ -3094,8 +3094,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_demo",
-      "community": 48,
-      "community_name": "main",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "demo.py"
     },
     {
@@ -3105,8 +3105,8 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "src_climb_beta_demo_default_detector_factory",
-      "community": 48,
-      "community_name": "main",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "default_detector_factory()"
     },
     {
@@ -3160,8 +3160,8 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "src_climb_beta_demo_demoservice_detector",
-      "community": 54,
-      "community_name": "evaluate",
+      "community": 47,
+      "community_name": "group.py",
       "norm_label": ".detector()"
     },
     {
@@ -3187,15 +3187,15 @@
       "norm_label": ".handle()"
     },
     {
-      "label": "Logic behind the Gradio demo: photo + colour -> highlighted route + summary.",
+      "label": "Logic behind the Gradio demo: photo + colour -> highlighted route + summary.  Ke",
       "file_type": "rationale",
       "source_file": "src/climb_beta/demo.py",
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_demo_rationale_1",
-      "community": 48,
-      "community_name": "main",
-      "norm_label": "logic behind the gradio demo: photo + colour -> highlighted route + summary."
+      "community": 41,
+      "community_name": "run",
+      "norm_label": "logic behind the gradio demo: photo + colour -> highlighted route + summary.  ke"
     },
     {
       "label": "Grade picker options: \"any\", then the grade circuits easiest first.",
@@ -3215,8 +3215,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_detect",
-      "community": 34,
-      "community_name": "detect.py",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "detect.py"
     },
     {
@@ -3226,8 +3226,8 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "src_climb_beta_detect_detectorlike",
-      "community": 54,
-      "community_name": "evaluate",
+      "community": 57,
+      "community_name": "imageio.py",
       "norm_label": "detectorlike"
     },
     {
@@ -3237,8 +3237,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_detect_py_protocol",
-      "community": 54,
-      "community_name": "evaluate",
+      "community": 57,
+      "community_name": "imageio.py",
       "norm_label": "protocol"
     },
     {
@@ -3248,8 +3248,8 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "src_climb_beta_detect_detectorlike_predict",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 34,
+      "community_name": "detect.py",
       "norm_label": ".predict()"
     },
     {
@@ -3259,8 +3259,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_detect_py_imagebgr",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 34,
+      "community_name": "detect.py",
       "norm_label": "imagebgr"
     },
     {
@@ -3292,8 +3292,8 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "src_climb_beta_detect_resolve_weights",
-      "community": 34,
-      "community_name": "detect.py",
+      "community": 56,
+      "community_name": "resolve_weights",
       "norm_label": "resolve_weights()"
     },
     {
@@ -3303,8 +3303,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_detect_py_path",
-      "community": 34,
-      "community_name": "detect.py",
+      "community": 56,
+      "community_name": "resolve_weights",
       "norm_label": "path"
     },
     {
@@ -3325,8 +3325,8 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "src_climb_beta_detect_detector_init",
-      "community": 34,
-      "community_name": "detect.py",
+      "community": 56,
+      "community_name": "resolve_weights",
       "norm_label": ".__init__()"
     },
     {
@@ -3347,8 +3347,8 @@
       "source_location": "L88",
       "_origin": "ast",
       "id": "src_climb_beta_detect_detector_predict",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 34,
+      "community_name": "detect.py",
       "norm_label": ".predict()"
     },
     {
@@ -3358,8 +3358,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_detect_rationale_1",
-      "community": 34,
-      "community_name": "detect.py",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "run the yolo11-seg detector and return full-resolution `detection` masks.  ultra"
     },
     {
@@ -3380,8 +3380,8 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "src_climb_beta_detect_rationale_47",
-      "community": 34,
-      "community_name": "detect.py",
+      "community": 56,
+      "community_name": "resolve_weights",
       "norm_label": "a local path, or `hf://<user>/<repo>/<file>` downloaded from the hf hub."
     },
     {
@@ -3402,8 +3402,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_imageio",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "imageio.py"
     },
     {
@@ -3413,8 +3413,8 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "src_climb_beta_imageio_read_bgr",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "read_bgr()"
     },
     {
@@ -3424,8 +3424,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_imageio_py_path",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "path"
     },
     {
@@ -3435,8 +3435,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_imageio_py_imagebgr",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "imagebgr"
     },
     {
@@ -3446,8 +3446,8 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "src_climb_beta_imageio_write_bgr",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "write_bgr()"
     },
     {
@@ -3457,8 +3457,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_imageio_rationale_1",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "image read/write with the package's types (bgr uint8)."
     },
     {
@@ -3468,8 +3468,8 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "src_climb_beta_imageio_rationale_14",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "read an image as bgr uint8, or none if it can't be read. handles non-ascii paths"
     },
     {
@@ -3776,8 +3776,8 @@
       "source_location": "L122",
       "_origin": "ast",
       "id": "src_climb_beta_masks_normalise",
-      "community": 30,
-      "community_name": "convert_export",
+      "community": 23,
+      "community_name": "masks.py",
       "norm_label": "normalise()"
     },
     {
@@ -3897,8 +3897,8 @@
       "source_location": "L123",
       "_origin": "ast",
       "id": "src_climb_beta_masks_rationale_123",
-      "community": 30,
-      "community_name": "convert_export",
+      "community": 23,
+      "community_name": "masks.py",
       "norm_label": "pixel polygon -> yolo normalised [0, 1] coords."
     },
     {
@@ -4051,8 +4051,8 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "src_climb_beta_metrics_detection_average_precision",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 46,
+      "community_name": "ClassStats",
       "norm_label": "average_precision()"
     },
     {
@@ -4062,8 +4062,8 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "src_climb_beta_metrics_detection_classstats",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 46,
+      "community_name": "ClassStats",
       "norm_label": "classstats"
     },
     {
@@ -4073,8 +4073,8 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "src_climb_beta_metrics_detection_classstats_recall",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 46,
+      "community_name": "ClassStats",
       "norm_label": ".recall()"
     },
     {
@@ -4084,8 +4084,8 @@
       "source_location": "L89",
       "_origin": "ast",
       "id": "src_climb_beta_metrics_detection_classstats_ap50",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 46,
+      "community_name": "ClassStats",
       "norm_label": ".ap50()"
     },
     {
@@ -4139,8 +4139,8 @@
       "source_location": "L111",
       "_origin": "ast",
       "id": "src_climb_beta_metrics_detection_detectionaccumulator_init",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 46,
+      "community_name": "ClassStats",
       "norm_label": ".__init__()"
     },
     {
@@ -4205,8 +4205,8 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "src_climb_beta_metrics_detection_rationale_59",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 46,
+      "community_name": "ClassStats",
       "norm_label": "voc all-point interpolated ap (area under the monotone precision-recall curve)."
     },
     {
@@ -4419,7 +4419,7 @@
       "norm_label": "raise if a wall in `split` also appears in another split of the manifest."
     },
     {
-      "label": "Load and validate routes.yaml.      Entries: {image: <file name in the test sp",
+      "label": "Load and validate routes.yaml.      Entries: {image: <file name in the test spli",
       "file_type": "rationale",
       "source_file": "src/climb_beta/metrics/exit_criteria.py",
       "source_location": "L127",
@@ -4427,7 +4427,7 @@
       "id": "src_climb_beta_metrics_exit_criteria_rationale_127",
       "community": 49,
       "community_name": "group_routes",
-      "norm_label": "load and validate routes.yaml.      entries: {image: <file name in the test sp"
+      "norm_label": "load and validate routes.yaml.      entries: {image: <file name in the test spli"
     },
     {
       "label": "route.py",
@@ -4579,8 +4579,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_pipeline",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "pipeline.py"
     },
     {
@@ -4590,8 +4590,8 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "src_climb_beta_pipeline_classifierlike",
-      "community": 54,
-      "community_name": "evaluate",
+      "community": 57,
+      "community_name": "imageio.py",
       "norm_label": "classifierlike"
     },
     {
@@ -4601,8 +4601,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_pipeline_py_protocol",
-      "community": 54,
-      "community_name": "evaluate",
+      "community": 57,
+      "community_name": "imageio.py",
       "norm_label": "protocol"
     },
     {
@@ -4612,8 +4612,8 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "src_climb_beta_pipeline_classifierlike_classes",
-      "community": 54,
-      "community_name": "evaluate",
+      "community": 57,
+      "community_name": "imageio.py",
       "norm_label": ".classes()"
     },
     {
@@ -4705,15 +4705,15 @@
       "norm_label": "colourmethod"
     },
     {
-      "label": "Photo -> detections -> hold colours -> routes, in one call.  detector (colour-",
+      "label": "Photo -> detections -> hold colours -> routes, in one call.  detector (colour-bl",
       "file_type": "rationale",
       "source_file": "src/climb_beta/pipeline.py",
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_pipeline_rationale_1",
-      "community": 57,
-      "community_name": "imageio.py",
-      "norm_label": "photo -> detections -> hold colours -> routes, in one call.  detector (colour-"
+      "community": 41,
+      "community_name": "run",
+      "norm_label": "photo -> detections -> hold colours -> routes, in one call.  detector (colour-bl"
     },
     {
       "label": "JSON summary. `grade` picks each colour's named route among that grade only.",
@@ -4727,7 +4727,7 @@
       "norm_label": "json summary. `grade` picks each colour's named route among that grade only."
     },
     {
-      "label": "Run the whole Phase 1 pipeline on one photo.      `colours`: which colours to",
+      "label": "Run the whole Phase 1 pipeline on one photo.      `colours`: which colours to gr",
       "file_type": "rationale",
       "source_file": "src/climb_beta/pipeline.py",
       "source_location": "L90",
@@ -4735,7 +4735,7 @@
       "id": "src_climb_beta_pipeline_rationale_90",
       "community": 57,
       "community_name": "imageio.py",
-      "norm_label": "run the whole phase 1 pipeline on one photo.      `colours`: which colours to"
+      "norm_label": "run the whole phase 1 pipeline on one photo.      `colours`: which colours to gr"
     },
     {
       "label": "__init__.py",
@@ -4777,8 +4777,8 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "src_climb_beta_route_group_routeconfig",
-      "community": 36,
-      "community_name": "test_train_detector.py",
+      "community": 57,
+      "community_name": "imageio.py",
       "norm_label": "routeconfig"
     },
     {
@@ -4788,8 +4788,8 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "src_climb_beta_route_group_load_route_config",
-      "community": 36,
-      "community_name": "test_train_detector.py",
+      "community": 50,
+      "community_name": "RouteConfig",
       "norm_label": "load_route_config()"
     },
     {
@@ -4799,8 +4799,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_climb_beta_route_group_py_path",
-      "community": 36,
-      "community_name": "test_train_detector.py",
+      "community": 50,
+      "community_name": "RouteConfig",
       "norm_label": "path"
     },
     {
@@ -5327,8 +5327,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_types",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": "types.py"
     },
     {
@@ -5338,8 +5338,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "src_climb_beta_types_detection",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": "detection"
     },
     {
@@ -5349,8 +5349,8 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "src_climb_beta_types_detection_area",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": ".area()"
     },
     {
@@ -5360,8 +5360,8 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "src_climb_beta_types_detection_centroid",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": ".centroid()"
     },
     {
@@ -5371,8 +5371,8 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "src_climb_beta_types_detection_bbox",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": ".bbox()"
     },
     {
@@ -5382,8 +5382,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_climb_beta_types_rationale_1",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": "core data types shared by detector, colour, route, eval and app."
     },
     {
@@ -5393,8 +5393,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_climb_beta_types_rationale_19",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": "one detector instance: a mask and a class (hold, volume or tape)."
     },
     {
@@ -5404,8 +5404,8 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "src_climb_beta_types_rationale_33",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": "(x, y) centroid of the mask in pixels."
     },
     {
@@ -5415,8 +5415,8 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "src_climb_beta_types_rationale_40",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": "(x0, y0, x1, y1), inclusive-exclusive."
     },
     {
@@ -5426,8 +5426,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_fakes",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "fakes.py"
     },
     {
@@ -5470,8 +5470,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "tests_fakes_fakedetector_predict",
-      "community": 49,
-      "community_name": "group_routes",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": ".predict()"
     },
     {
@@ -5481,8 +5481,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_fakes_py_imagebgr",
-      "community": 49,
-      "community_name": "group_routes",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "imagebgr"
     },
     {
@@ -5492,8 +5492,8 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "tests_fakes_fakeclassifier",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "fakeclassifier"
     },
     {
@@ -5503,8 +5503,8 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "tests_fakes_fakeclassifier_init",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": ".__init__()"
     },
     {
@@ -5514,8 +5514,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "tests_fakes_fakeclassifier_classes",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": ".classes()"
     },
     {
@@ -5525,8 +5525,8 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "tests_fakes_fakeclassifier_predict",
-      "community": 49,
-      "community_name": "group_routes",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": ".predict()"
     },
     {
@@ -5536,8 +5536,8 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "tests_fakes_wall_scene",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "wall_scene()"
     },
     {
@@ -5547,8 +5547,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_fakes_rationale_1",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "test doubles for the detector and the crop classifier."
     },
     {
@@ -5569,8 +5569,8 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "tests_fakes_rationale_36",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "a 600x800 wall: a 5-hold red route with start tape, a 4-hold blue route, warm li"
     },
     {
@@ -5756,8 +5756,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_classify_rules_cli",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 30,
+      "community_name": "convert_export",
       "norm_label": "test_classify_rules_cli.py"
     },
     {
@@ -5767,8 +5767,8 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "tests_test_classify_rules_cli_scene",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 30,
+      "community_name": "convert_export",
       "norm_label": "_scene()"
     },
     {
@@ -5778,8 +5778,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_test_classify_rules_cli_py_path",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 30,
+      "community_name": "convert_export",
       "norm_label": "path"
     },
     {
@@ -5789,8 +5789,8 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "tests_test_classify_rules_cli_test_cli_labels_holds_and_tape",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 30,
+      "community_name": "convert_export",
       "norm_label": "test_cli_labels_holds_and_tape()"
     },
     {
@@ -5800,8 +5800,8 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "tests_test_classify_rules_cli_test_cli_missing_image",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 30,
+      "community_name": "convert_export",
       "norm_label": "test_cli_missing_image()"
     },
     {
@@ -6097,8 +6097,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_colour_tape",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 55,
+      "community_name": "test_colour_tape.py",
       "norm_label": "test_colour_tape.py"
     },
     {
@@ -6108,8 +6108,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "tests_test_colour_tape_diamond",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 55,
+      "community_name": "test_colour_tape.py",
       "norm_label": "_diamond()"
     },
     {
@@ -6119,8 +6119,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_test_colour_tape_py_ndarray",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 55,
+      "community_name": "test_colour_tape.py",
       "norm_label": "ndarray"
     },
     {
@@ -6130,8 +6130,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_test_colour_tape_py_mask",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 55,
+      "community_name": "test_colour_tape.py",
       "norm_label": "mask"
     },
     {
@@ -6141,8 +6141,8 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "tests_test_colour_tape_test_diamond_gets_its_circuit_colour",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 55,
+      "community_name": "test_colour_tape.py",
       "norm_label": "test_diamond_gets_its_circuit_colour()"
     },
     {
@@ -6152,8 +6152,8 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "tests_test_colour_tape_test_volumes_stay_uncoloured",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 55,
+      "community_name": "test_colour_tape.py",
       "norm_label": "test_volumes_stay_uncoloured()"
     },
     {
@@ -6174,8 +6174,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_colour_tape_rationale_1",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 55,
+      "community_name": "test_colour_tape.py",
       "norm_label": "tape diamonds get a colour too: at basecamp it's the route's grade circuit."
     },
     {
@@ -6240,8 +6240,8 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "tests_test_colour_voting_test_pixel_labels_cover_hue_circle",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "test_pixel_labels_cover_hue_circle()"
     },
     {
@@ -6262,8 +6262,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_colour_white",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "test_colour_white.py"
     },
     {
@@ -6273,8 +6273,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "tests_test_colour_white_hold",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "_hold()"
     },
     {
@@ -6284,8 +6284,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "tests_test_colour_white_test_white_hold_is_white",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "test_white_hold_is_white()"
     },
     {
@@ -6295,8 +6295,8 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "tests_test_colour_white_test_chalked_white_hold_is_white",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "test_chalked_white_hold_is_white()"
     },
     {
@@ -6306,8 +6306,8 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "tests_test_colour_white_test_heavily_chalked_colour_hold_votes_on_ring",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "test_heavily_chalked_colour_hold_votes_on_ring()"
     },
     {
@@ -6317,8 +6317,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "tests_test_colour_white_test_grey_hold_stays_grey",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "test_grey_hold_stays_grey()"
     },
     {
@@ -6328,8 +6328,8 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "tests_test_colour_white_test_light_grey_chalk_like_body_but_dim_ring_is_grey",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "test_light_grey_chalk_like_body_but_dim_ring_is_grey()"
     },
     {
@@ -6339,8 +6339,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_colour_white_rationale_1",
-      "community": 41,
-      "community_name": "run",
+      "community": 21,
+      "community_name": "chalk",
       "norm_label": "white holds vs chalk: the chalk filter must not delete white holds."
     },
     {
@@ -6449,8 +6449,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_crop_classifier",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 49,
+      "community_name": "group_routes",
       "norm_label": "test_crop_classifier.py"
     },
     {
@@ -6493,8 +6493,8 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "tests_test_crop_classifier_crops",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 49,
+      "community_name": "group_routes",
       "norm_label": "_crops()"
     },
     {
@@ -6504,8 +6504,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_test_crop_classifier_py_path",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 49,
+      "community_name": "group_routes",
       "norm_label": "path"
     },
     {
@@ -6515,8 +6515,8 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "tests_test_crop_classifier_test_unknown_colour_folder_rejected",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 49,
+      "community_name": "group_routes",
       "norm_label": "test_unknown_colour_folder_rejected()"
     },
     {
@@ -6526,8 +6526,8 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "tests_test_crop_classifier_test_train_and_predict_smoke",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 49,
+      "community_name": "group_routes",
       "norm_label": "test_train_and_predict_smoke()"
     },
     {
@@ -6537,8 +6537,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_crops",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "test_crops.py"
     },
     {
@@ -6548,8 +6548,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "tests_test_crops_test_crop_is_square_masked_and_centred",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "test_crop_is_square_masked_and_centred()"
     },
     {
@@ -6559,8 +6559,8 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "tests_test_crops_test_crop_at_image_edge_and_empty",
-      "community": 21,
-      "community_name": "chalk",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "test_crop_at_image_edge_and_empty()"
     },
     {
@@ -6570,8 +6570,8 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "tests_test_crops_dataset",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "_dataset()"
     },
     {
@@ -6581,8 +6581,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_test_crops_py_path",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "path"
     },
     {
@@ -6592,8 +6592,8 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "tests_test_crops_test_write_crops_imagefolder_and_index",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "test_write_crops_imagefolder_and_index()"
     },
     {
@@ -6603,8 +6603,8 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "tests_test_crops_test_sidecar_mismatch_is_an_error",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "test_sidecar_mismatch_is_an_error()"
     },
     {
@@ -6614,8 +6614,8 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "tests_test_crops_test_cli",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 39,
+      "community_name": "_dataset",
       "norm_label": "test_cli()"
     },
     {
@@ -6669,8 +6669,8 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "tests_test_demo_test_handle_edge_cases",
-      "community": 48,
-      "community_name": "main",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "test_handle_edge_cases()"
     },
     {
@@ -6680,8 +6680,8 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "tests_test_demo_test_default_factory_requires_env",
-      "community": 48,
-      "community_name": "main",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "test_default_factory_requires_env()"
     },
     {
@@ -6691,8 +6691,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_test_demo_py_monkeypatch",
-      "community": 48,
-      "community_name": "main",
+      "community": 41,
+      "community_name": "run",
       "norm_label": "monkeypatch"
     },
     {
@@ -6768,8 +6768,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "tests_test_detect_test_resolve_weights",
-      "community": 34,
-      "community_name": "detect.py",
+      "community": 56,
+      "community_name": "resolve_weights",
       "norm_label": "test_resolve_weights()"
     },
     {
@@ -6779,8 +6779,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_test_detect_py_path",
-      "community": 34,
-      "community_name": "detect.py",
+      "community": 56,
+      "community_name": "resolve_weights",
       "norm_label": "path"
     },
     {
@@ -6801,8 +6801,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_detection_metrics",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 58,
+      "community_name": "test_detection_metrics.py",
       "norm_label": "test_detection_metrics.py"
     },
     {
@@ -6812,8 +6812,8 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "tests_test_detection_metrics_box",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 58,
+      "community_name": "test_detection_metrics.py",
       "norm_label": "box()"
     },
     {
@@ -6823,8 +6823,8 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "tests_test_detection_metrics_test_greedy_matching_highest_score_wins",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 58,
+      "community_name": "test_detection_metrics.py",
       "norm_label": "test_greedy_matching_highest_score_wins()"
     },
     {
@@ -6834,8 +6834,8 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tests_test_detection_metrics_test_iou_threshold",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 58,
+      "community_name": "test_detection_metrics.py",
       "norm_label": "test_iou_threshold()"
     },
     {
@@ -6845,8 +6845,8 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "tests_test_detection_metrics_test_ap_hand_computed",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 46,
+      "community_name": "ClassStats",
       "norm_label": "test_ap_hand_computed()"
     },
     {
@@ -6856,8 +6856,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "tests_test_detection_metrics_test_accumulator_recall_map_and_class_separation",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 58,
+      "community_name": "test_detection_metrics.py",
       "norm_label": "test_accumulator_recall_map_and_class_separation()"
     },
     {
@@ -7235,10 +7235,21 @@
       "norm_label": "test_compose_wires_label_studio_and_gpu_sam2()"
     },
     {
-      "label": "test_local_state_dirs_are_gitignored()",
+      "label": "test_host_ports_stay_out_of_other_local_apps()",
       "file_type": "code",
       "source_file": "tests/test_labelling_compose.py",
       "source_location": "L21",
+      "_origin": "ast",
+      "id": "tests_test_labelling_compose_test_host_ports_stay_out_of_other_local_apps",
+      "community": 49,
+      "community_name": "group_routes",
+      "norm_label": "test_host_ports_stay_out_of_other_local_apps()"
+    },
+    {
+      "label": "test_local_state_dirs_are_gitignored()",
+      "file_type": "code",
+      "source_file": "tests/test_labelling_compose.py",
+      "source_location": "L28",
       "_origin": "ast",
       "id": "tests_test_labelling_compose_test_local_state_dirs_are_gitignored",
       "community": 49,
@@ -7249,7 +7260,7 @@
       "label": "test_backend_image_targets_blackwell()",
       "file_type": "code",
       "source_file": "tests/test_labelling_compose.py",
-      "source_location": "L26",
+      "source_location": "L33",
       "_origin": "ast",
       "id": "tests_test_labelling_compose_test_backend_image_targets_blackwell",
       "community": 49,
@@ -7703,8 +7714,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_pipeline",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "test_pipeline.py"
     },
     {
@@ -7714,8 +7725,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "tests_test_pipeline_test_pipeline_finds_both_routes_and_red_start",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "test_pipeline_finds_both_routes_and_red_start()"
     },
     {
@@ -7725,8 +7736,8 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "tests_test_pipeline_test_pipeline_selected_colour_only",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "test_pipeline_selected_colour_only()"
     },
     {
@@ -7736,8 +7747,8 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "tests_test_pipeline_test_classifier_method_overrides_rules",
-      "community": 57,
-      "community_name": "imageio.py",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "test_classifier_method_overrides_rules()"
     },
     {
@@ -7747,8 +7758,8 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "tests_test_pipeline_test_find_route_cli",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "test_find_route_cli()"
     },
     {
@@ -7758,8 +7769,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_test_pipeline_py_path",
-      "community": 40,
-      "community_name": "preprocess",
+      "community": 36,
+      "community_name": "test_train_detector.py",
       "norm_label": "path"
     },
     {
@@ -7978,8 +7989,8 @@
       "source_location": "L73",
       "_origin": "ast",
       "id": "tests_test_route_group_test_config_loading_and_validation",
-      "community": 36,
-      "community_name": "test_train_detector.py",
+      "community": 50,
+      "community_name": "RouteConfig",
       "norm_label": "test_config_loading_and_validation()"
     },
     {
@@ -8077,8 +8088,8 @@
       "source_location": "L137",
       "_origin": "ast",
       "id": "tests_test_route_group_test_finish_top_frac_validated",
-      "community": 36,
-      "community_name": "test_train_detector.py",
+      "community": 50,
+      "community_name": "RouteConfig",
       "norm_label": "test_finish_top_frac_validated()"
     },
     {
@@ -8088,8 +8099,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_test_route_group_py_path",
-      "community": 36,
-      "community_name": "test_train_detector.py",
+      "community": 50,
+      "community_name": "RouteConfig",
       "norm_label": "path"
     },
     {
@@ -8220,8 +8231,8 @@
       "source_location": "L238",
       "_origin": "ast",
       "id": "tests_test_route_group_test_shared_config_validated",
-      "community": 36,
-      "community_name": "test_train_detector.py",
+      "community": 50,
+      "community_name": "RouteConfig",
       "norm_label": "test_shared_config_validated()"
     },
     {
@@ -8682,8 +8693,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_types",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": "test_types.py"
     },
     {
@@ -8693,8 +8704,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "tests_test_types_test_detection_geometry",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": "test_detection_geometry()"
     },
     {
@@ -8704,8 +8715,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "tests_test_types_test_empty_detection_is_safe",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": "test_empty_detection_is_safe()"
     },
     {
@@ -8715,8 +8726,8 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "tests_test_types_test_imageio_roundtrip_and_missing",
-      "community": 32,
-      "community_name": "convert_ls_export",
+      "community": 44,
+      "community_name": "Detection",
       "norm_label": "test_imageio_roundtrip_and_missing()"
     },
     {
@@ -10533,6 +10544,39 @@
       "community": 53,
       "community_name": "2026-11-10",
       "norm_label": "label and export tape diamond colour (#90)"
+    },
+    {
+      "label": "2026-12-03.md",
+      "file_type": "document",
+      "source_file": "logs/2026-12-03.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "logs_2026_12_03",
+      "community": 59,
+      "community_name": "2026-12-03",
+      "norm_label": "2026-12-03.md"
+    },
+    {
+      "label": "2026-12-03",
+      "file_type": "document",
+      "source_file": "logs/2026-12-03.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "logs_2026_12_03_2026_12_03",
+      "community": 59,
+      "community_name": "2026-12-03",
+      "norm_label": "2026-12-03"
+    },
+    {
+      "label": "Moved the labelling stack to host ports 8200/8290 (#93)",
+      "file_type": "document",
+      "source_file": "logs/2026-12-03.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "logs_2026_12_03_moved_the_labelling_stack_to_host_ports_8200_8290_93",
+      "community": 59,
+      "community_name": "2026-12-03",
+      "norm_label": "moved the labelling stack to host ports 8200/8290 (#93)"
     },
     {
       "label": "plan.md",
@@ -28401,7 +28445,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_labelling_compose.py",
-      "source_location": "L26",
+      "source_location": "L33",
       "weight": 1.0,
       "_origin": "ast",
       "source": "tests_test_labelling_compose",
@@ -28424,6 +28468,17 @@
       "confidence": "EXTRACTED",
       "source_file": "tests/test_labelling_compose.py",
       "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_test_labelling_compose",
+      "target": "tests_test_labelling_compose_test_host_ports_stay_out_of_other_local_apps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_labelling_compose.py",
+      "source_location": "L28",
       "weight": 1.0,
       "_origin": "ast",
       "source": "tests_test_labelling_compose",
@@ -32493,6 +32548,28 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "logs/2026-12-03.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "logs_2026_12_03",
+      "target": "logs_2026_12_03_2026_12_03",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "logs/2026-12-03.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "logs_2026_12_03_2026_12_03",
+      "target": "logs_2026_12_03_moved_the_labelling_stack_to_host_ports_8200_8290_93",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "plan.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -32613,5 +32690,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "cc28e26f501a05be9281a1a743773068b9816c2f"
+  "built_at_commit": "28355efd1a83f5a04b8fc82aa929657da6a8894e"
 }

@@ -18,6 +18,13 @@ def test_compose_wires_label_studio_and_gpu_sam2() -> None:
     assert gpu["driver"] == "nvidia" and "gpu" in gpu["capabilities"]
 
 
+def test_host_ports_stay_out_of_other_local_apps() -> None:
+    # host ports from the machine-wide plan; container ports stay 8080/9090
+    c = yaml.safe_load(COMPOSE.read_text())
+    assert c["services"]["label-studio"]["ports"] == ["8200:8080"]
+    assert c["services"]["sam2"]["ports"] == ["8290:9090"]
+
+
 def test_local_state_dirs_are_gitignored() -> None:
     ignore = (ROOT / ".gitignore").read_text()
     assert "labelling/.ls-data/" in ignore and "labelling/.sam2-models/" in ignore

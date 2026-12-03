@@ -22,9 +22,9 @@ Pull existing photos with `python data/sync_hf.py pull`.
 ## 2. Start
 ```bash
 docker compose -f labelling/docker-compose.yml up -d --build   # first build: ~15 min, ~12 GB
-curl http://localhost:9090/                                     # {"status":"UP"} once SAM is loaded
+curl http://localhost:8290/                                     # {"status":"UP"} once SAM is loaded
 ```
-Open http://localhost:8080 and log in with the `.env` user. Then go to **Account &
+Open http://localhost:8200 and log in with the `.env` user. Then go to **Account &
 Settings → Personal Access Token**, copy the token into `.env` as
 `LABEL_STUDIO_API_KEY`, and restart the backend so it can fetch images:
 `docker compose -f labelling/docker-compose.yml up -d sam2`.
