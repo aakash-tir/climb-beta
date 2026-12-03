@@ -2,7 +2,7 @@
 #
 #   cp .env.example .env            # at the repo root; fill LABEL_STUDIO_* values
 #   docker compose -f labelling/docker-compose.yml up -d --build
-#   open http://localhost:8080      # runbook: docs/runbooks/labelling.md
+#   open http://localhost:8200      # runbook: docs/runbooks/labelling.md
 #
 # Needs an NVIDIA GPU (the SAM 2 backend is CUDA-only) and the NVIDIA container runtime.
 # Photos are mounted read-only from data/basecamp (gitignored); Label Studio's own
@@ -13,7 +13,7 @@ services:
   label-studio:
     image: heartexlabs/label-studio:1.23.2
     ports:
-      - "8080:8080"
+      - "8200:8080"
     env_file:
       - path: ../.env
         required: false
@@ -32,7 +32,7 @@ services:
       context: ./sam2-backend
     image: climb-beta/sam2-backend:sm120
     ports:
-      - "9090:9090"
+      - "8290:9090"
     env_file:
       - path: ../.env
         required: false

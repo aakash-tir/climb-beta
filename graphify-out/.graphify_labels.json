@@ -43,6 +43,9 @@
   "41": "run",
   "42": "test_labelling_compose.py",
   "43": "__init__.py",
+  "44": "Detection",
+  "45": "colour_detections",
+  "46": "ClassStats",
   "47": "group.py",
   "48": "main",
   "49": "group_routes",
@@ -51,5 +54,9 @@
   "52": "build_space.py",
   "53": "2026-11-10",
   "54": "evaluate",
-  "57": "imageio.py"
+  "55": "test_colour_tape.py",
+  "56": "resolve_weights",
+  "57": "imageio.py",
+  "58": "test_detection_metrics.py",
+  "59": "2026-12-03"
 }

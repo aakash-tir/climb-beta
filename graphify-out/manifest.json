@@ -1,597 +1,602 @@
 {
   ".claude/.mcp.json": {
-    "mtime": 1794345739.3598826,
+    "mtime": 1796334034.5641694,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
     "semantic_hash": ""
   },
   ".claude/hooks/protect-main.sh": {
-    "mtime": 1794345739.3767393,
+    "mtime": 1796334034.5666392,
     "ast_hash": "2dabb6f3a72452a8f1364519aa057d76",
     "semantic_hash": ""
   },
   ".claude/settings.json": {
-    "mtime": 1794345739.3832538,
+    "mtime": 1796334034.5712485,
     "ast_hash": "e5911c4852c8447abdb5eb642eb19c32",
     "semantic_hash": ""
   },
   ".claude/skills/architecture-diagram/resources/generate_diagram.py": {
-    "mtime": 1794345739.3737447,
+    "mtime": 1796334034.574255,
     "ast_hash": "2691dbf85c989570823e2d462eed60d9",
     "semantic_hash": ""
   },
   "pyproject.toml": {
-    "mtime": 1794345739.3747363,
+    "mtime": 1796334034.6377287,
     "ast_hash": "67cd69641f6254f3111172bc5031e88c",
     "semantic_hash": ""
   },
   "src/climb_beta/__init__.py": {
-    "mtime": 1794345739.3767393,
+    "mtime": 1796334034.64079,
     "ast_hash": "c35a21543ff531687fe49d6eb678e270",
     "semantic_hash": ""
   },
   "src/climb_beta/config.py": {
-    "mtime": 1794346535.0211134,
-    "ast_hash": "38d50bae37ee5691905639f5310cb7f7",
+    "mtime": 1796334034.6484616,
+    "ast_hash": "d7869ffb4823dd974ab1df9dc33994bf",
     "semantic_hash": ""
   },
   "src/climb_beta/types.py": {
-    "mtime": 1794345739.3797357,
+    "mtime": 1796334034.6756835,
     "ast_hash": "555793f9704064e907d2d08a05e91562",
     "semantic_hash": ""
   },
   "tests/test_config.py": {
-    "mtime": 1794346605.1710844,
-    "ast_hash": "7a524ac72597f78b104610b20c3c7178",
+    "mtime": 1796334034.687836,
+    "ast_hash": "029210acb39d5b24cd0d7a2ea5bc8659",
     "semantic_hash": ""
   },
   "tests/test_types.py": {
-    "mtime": 1794345739.3899996,
+    "mtime": 1796334034.7096932,
     "ast_hash": "c49e8370c1eda07f17ad2cd5ad02c6d5",
     "semantic_hash": ""
   },
   ".claude/CLAUDE.md": {
-    "mtime": 1794345739.3757381,
+    "mtime": 1796334034.565226,
     "ast_hash": "c23eb0e8da39762e4004c8fdc66c54fc",
     "semantic_hash": ""
   },
   ".claude/progress.md": {
-    "mtime": 1794345739.3787377,
+    "mtime": 1796334034.567171,
     "ast_hash": "0485d32a847be93be6e624e2faf79245",
     "semantic_hash": ""
   },
   ".claude/project-context.md": {
-    "mtime": 1794347183.5190003,
-    "ast_hash": "99ad4b43e66fd1c6475c913a4ff3284a",
+    "mtime": 1796334034.5683937,
+    "ast_hash": "ac26826443528175892091bb3242b774",
     "semantic_hash": ""
   },
   ".claude/rules/frontend/react.md": {
-    "mtime": 1794345739.3807373,
+    "mtime": 1796334034.5683937,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
     "semantic_hash": ""
   },
   ".claude/rules/issue-workflow.md": {
-    "mtime": 1794345739.3812432,
+    "mtime": 1796334034.5699642,
     "ast_hash": "77f8cce0a55655e336691c74b3832ebe",
     "semantic_hash": ""
   },
   ".claude/skills/architecture-diagram/SKILL.md": {
-    "mtime": 1794345739.3842523,
+    "mtime": 1796334034.5732553,
     "ast_hash": "abab6761d8eb1fc147e89f1dac11f18b",
     "semantic_hash": ""
   },
   ".claude/skills/architecture-diagram/resources/template.html": {
-    "mtime": 1794345739.3767393,
+    "mtime": 1796334034.5752552,
     "ast_hash": "98a585ac84e7acddcc48fd621eda149d",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/bug.yml": {
-    "mtime": 1794345739.3797357,
+    "mtime": 1796334034.577255,
     "ast_hash": "f4824c1e60c76de8468e821fc46f136a",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/feature.yml": {
-    "mtime": 1794345739.3812432,
+    "mtime": 1796334034.5782561,
     "ast_hash": "b9441c0214314392e7bab5fe60984d02",
     "semantic_hash": ""
   },
   ".github/pull_request_template.md": {
-    "mtime": 1794345739.3832538,
+    "mtime": 1796334034.5792549,
     "ast_hash": "efde320f9fb8eea473c0295be8b1ba0a",
     "semantic_hash": ""
   },
   ".github/workflows/python.yml": {
-    "mtime": 1794345739.3842523,
+    "mtime": 1796334034.580255,
     "ast_hash": "835409131327ba443b49482e7dda124b",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1794345739.3737447,
+    "mtime": 1796334034.5823524,
     "ast_hash": "48faf3adc01c934b7ebac28ad0d316b8",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1794345739.3777382,
+    "mtime": 1796334034.5851781,
     "ast_hash": "75bdcf3fef6cb1c3c073b68e33a8b9e2",
     "semantic_hash": ""
   },
   "configs/classes.yaml": {
-    "mtime": 1794345739.3747363,
+    "mtime": 1796334034.5926793,
     "ast_hash": "da98a05111d17a3a44b599cb4e534d54",
     "semantic_hash": ""
   },
   "configs/colours.yaml": {
-    "mtime": 1794346535.0040073,
-    "ast_hash": "fb29389e1ebdc8599af00536f52dc024",
+    "mtime": 1796334034.593193,
+    "ast_hash": "78dac5a877ce324d22051209093743eb",
     "semantic_hash": ""
   },
   "docs/future.md": {
-    "mtime": 1794345739.3812432,
+    "mtime": 1796334034.6049578,
     "ast_hash": "9d5034ab170e3e4fe7526a86ecd943a5",
     "semantic_hash": ""
   },
   "docs/research/colour-rules.md": {
-    "mtime": 1794345739.3822536,
+    "mtime": 1796334034.6059575,
     "ast_hash": "41124c18bbda12065b4688bb1c28f112",
     "semantic_hash": ""
   },
   "docs/research/datasets-and-labelling.md": {
-    "mtime": 1794345739.3832538,
+    "mtime": 1796334034.606959,
     "ast_hash": "87f6905f8056140bef9fc06e2ac4e8af",
     "semantic_hash": ""
   },
   "docs/research/prior-art-and-approach.md": {
-    "mtime": 1794345739.3842523,
+    "mtime": 1796334034.6084888,
     "ast_hash": "a63612f0f21b27bf99ccafcb332503e8",
     "semantic_hash": ""
   },
   "docs/research/stack-and-hosting.md": {
-    "mtime": 1794345739.3747363,
+    "mtime": 1796334034.6094015,
     "ast_hash": "903b60cb1cdf5baa14c5361b7c51b5ff",
     "semantic_hash": ""
   },
   "plan.md": {
-    "mtime": 1794347111.681559,
-    "ast_hash": "82f6052a43b3d6dd71dd073a18704a73",
+    "mtime": 1796334034.636729,
+    "ast_hash": "a9af986e1bee63a1000abc4531e6e9f2",
     "semantic_hash": ""
   },
   "tests/synth.py": {
-    "mtime": 1794345739.3842523,
+    "mtime": 1796334034.6789913,
     "ast_hash": "a7fb71dd8fd2ce88e80801d9b012f802",
     "semantic_hash": ""
   },
   "tests/test_synth.py": {
-    "mtime": 1794345739.3879914,
+    "mtime": 1796334034.7074215,
     "ast_hash": "fae2f1d8bb2b292b21c4d25b7c3df2e7",
     "semantic_hash": ""
   },
   "logs/2026-11-08.md": {
-    "mtime": 1794345739.3852508,
+    "mtime": 1796334034.6346676,
     "ast_hash": "d5cf4e7c7c5b65ccd11b2c577ac163d7",
     "semantic_hash": ""
   },
   "src/climb_beta/masks.py": {
-    "mtime": 1794345739.3747363,
+    "mtime": 1796334034.663722,
     "ast_hash": "abbb604cffd58724511a5ca1d80a6a03",
     "semantic_hash": ""
   },
   "tests/test_masks.py": {
-    "mtime": 1794345739.3862522,
+    "mtime": 1796334034.6999123,
     "ast_hash": "c7f1520480b45bb0fdd88c6d8be25f46",
     "semantic_hash": ""
   },
   "src/climb_beta/colour/__init__.py": {
-    "mtime": 1794345739.3787377,
+    "mtime": 1796334034.6418655,
     "ast_hash": "61f4cc08b9f43623dc9459a18b8b88e4",
     "semantic_hash": ""
   },
   "src/climb_beta/colour/white_balance.py": {
-    "mtime": 1794345739.3757381,
+    "mtime": 1796334034.6474636,
     "ast_hash": "0720c57ec783a98d7e0d4f2c006280a3",
     "semantic_hash": ""
   },
   "tests/test_white_balance.py": {
-    "mtime": 1794345739.391507,
+    "mtime": 1796334034.7106986,
     "ast_hash": "f6cef12067fcb58c9cd9bb4e2876010e",
     "semantic_hash": ""
   },
   "src/climb_beta/colour/rules.py": {
-    "mtime": 1794345739.3737447,
+    "mtime": 1796334034.6457393,
     "ast_hash": "68522c0deefec57aa9baac100f2ddb58",
     "semantic_hash": ""
   },
   "tests/test_colour_voting.py": {
-    "mtime": 1794345739.386758,
+    "mtime": 1796334034.685665,
     "ast_hash": "3bb2495a06c33d9899c0e7cb6753573d",
     "semantic_hash": ""
   },
   "tests/test_colour_pink_red.py": {
-    "mtime": 1794345739.3862522,
+    "mtime": 1796334034.6832888,
     "ast_hash": "45a5ea498ced095d45a565ca2d13a63a",
     "semantic_hash": ""
   },
   "tests/test_colour_white.py": {
-    "mtime": 1794345739.3879914,
+    "mtime": 1796334034.6866643,
     "ast_hash": "cfdfe5c49adfd23ab11e6bad173642b4",
     "semantic_hash": ""
   },
   "colour/classify_rules.py": {
-    "mtime": 1794345739.3812432,
+    "mtime": 1796334034.58814,
     "ast_hash": "aa21ec6cb96ab7844e29b746d1c7eacb",
     "semantic_hash": ""
   },
   "src/climb_beta/colour/batch.py": {
-    "mtime": 1794346136.786347,
-    "ast_hash": "0786acce70f39b998a7c536538bdeb5c",
+    "mtime": 1796334034.6429615,
+    "ast_hash": "4a53bddee36febca9fd13bff9a1dd894",
     "semantic_hash": ""
   },
   "src/climb_beta/data/__init__.py": {
-    "mtime": 1794345739.3777382,
+    "mtime": 1796334034.6494615,
     "ast_hash": "9fd844a524210e702a6b787a01613bc7",
     "semantic_hash": ""
   },
   "src/climb_beta/data/yolo.py": {
-    "mtime": 1794345739.3777382,
+    "mtime": 1796334034.657189,
     "ast_hash": "4e5febabfb10502c46cb7773dd15b48d",
     "semantic_hash": ""
   },
   "tests/scripts.py": {
-    "mtime": 1794345739.3822536,
+    "mtime": 1796334034.678488,
     "ast_hash": "1b2f801a2f1be87d8697482355f85561",
     "semantic_hash": ""
   },
   "tests/test_classify_rules_cli.py": {
-    "mtime": 1794346136.8033142,
-    "ast_hash": "c7ed0cf83697fafe393ab1bd297cc24b",
+    "mtime": 1796334034.6809978,
+    "ast_hash": "2b365c87a1f6bd99acea9a9b07cd7cc9",
     "semantic_hash": ""
   },
   "data/convert_roboflow.py": {
-    "mtime": 1794345739.3832538,
+    "mtime": 1796334034.5986562,
     "ast_hash": "a4b0e7b553e9b29c74f0e1bb0b935cc0",
     "semantic_hash": ""
   },
   "src/climb_beta/data/coco_to_yolo.py": {
-    "mtime": 1794345739.3797357,
+    "mtime": 1796334034.6506553,
     "ast_hash": "e662c9d11c9d75ada481195335eaae84",
     "semantic_hash": ""
   },
   "tests/test_coco_to_yolo.py": {
-    "mtime": 1794345739.3797357,
+    "mtime": 1796334034.6809978,
     "ast_hash": "9662282b9341daac7e4c3add80501d56",
     "semantic_hash": ""
   },
   "src/climb_beta/data/sam_masks.py": {
-    "mtime": 1794345739.3747363,
+    "mtime": 1796334034.6544244,
     "ast_hash": "da8e314da0c8e4e754a9495e8fb8fc8d",
     "semantic_hash": ""
   },
   "src/climb_beta/imageio.py": {
-    "mtime": 1794345739.3822536,
+    "mtime": 1796334034.65939,
     "ast_hash": "2303604e43cf8984bc4db5420b37c68f",
     "semantic_hash": ""
   },
   "tests/test_sam_fallback.py": {
-    "mtime": 1794345739.391507,
+    "mtime": 1796334034.705912,
     "ast_hash": "200f2784d72de0ff7ae2c0a6075783cb",
     "semantic_hash": ""
   },
   "data/download_roboflow.py": {
-    "mtime": 1794345739.3737447,
+    "mtime": 1796334034.5999455,
     "ast_hash": "540b6dd0cb610acf09d0423b84054072",
     "semantic_hash": ""
   },
   "src/climb_beta/data/roboflow.py": {
-    "mtime": 1794345739.3832538,
+    "mtime": 1796334034.6532412,
     "ast_hash": "943ead6cbb2871e76506dc89dc4fb413",
     "semantic_hash": ""
   },
   "tests/test_roboflow.py": {
-    "mtime": 1794345739.3889966,
+    "mtime": 1796334034.7039123,
     "ast_hash": "b27feeddb9473a1a8d2d42e958199dd7",
     "semantic_hash": ""
   },
   "data/roboflow.yaml": {
-    "mtime": 1794345739.3757381,
+    "mtime": 1796334034.6004806,
     "ast_hash": "762e3af8a93852d7b3926f99f0b8a77f",
     "semantic_hash": ""
   },
   "data/split_by_wall.py": {
-    "mtime": 1794345739.3767393,
+    "mtime": 1796334034.6013885,
     "ast_hash": "887ed15aaf6ee941791a9c5ab1c391b9",
     "semantic_hash": ""
   },
   "src/climb_beta/data/split.py": {
-    "mtime": 1794345739.3757381,
+    "mtime": 1796334034.655442,
     "ast_hash": "87538f48b43d710331df3fed1ec7c938",
     "semantic_hash": ""
   },
   "tests/test_split.py": {
-    "mtime": 1794345739.3925188,
+    "mtime": 1796334034.7064164,
     "ast_hash": "a611b589c68f30cbc8a7d68698f905c6",
     "semantic_hash": ""
   },
   "data/basecamp/README.md": {
-    "mtime": 1794345739.3787377,
+    "mtime": 1796334034.5953271,
     "ast_hash": "8a6bd80f60f7a5c5ee5636e8601ed6fe",
     "semantic_hash": ""
   },
   "data/basecamp/walls.yaml": {
-    "mtime": 1794345755.8941624,
-    "ast_hash": "22e8770fab36fbd8fc47f8f9e168989d",
+    "mtime": 1796334034.5975573,
+    "ast_hash": "bef1cb17f837d6a4069abb30999f44eb",
     "semantic_hash": ""
   },
   "data/sync_hf.py": {
-    "mtime": 1794345739.3777382,
+    "mtime": 1796334034.6019528,
     "ast_hash": "c84ccfcca49c7fd64337502bc013b8f4",
     "semantic_hash": ""
   },
   "src/climb_beta/data/hf_sync.py": {
-    "mtime": 1794345739.3812432,
+    "mtime": 1796334034.65144,
     "ast_hash": "57d92878ac429f27ff937aeb296b205b",
     "semantic_hash": ""
   },
   "tests/test_hf_sync.py": {
-    "mtime": 1794345739.3899996,
+    "mtime": 1796334034.696824,
     "ast_hash": "ba954d5c11e3a4a2c684c7b5582e6cb9",
     "semantic_hash": ""
   },
   "labelling/export_to_yolo.py": {
-    "mtime": 1794352191.8556793,
-    "ast_hash": "37b6abda5764479e0a5e216882e018de",
+    "mtime": 1796334034.629112,
+    "ast_hash": "ee4a69fdc9b4038f2e80b9e099c6423c",
     "semantic_hash": ""
   },
   "src/climb_beta/data/ls_export.py": {
-    "mtime": 1794352191.8288052,
-    "ast_hash": "2772e7cf2be90c60a2595669bc3cbb91",
+    "mtime": 1796334034.6519616,
+    "ast_hash": "99fe4c085bfcd6625d858ada41a5bdfc",
     "semantic_hash": ""
   },
   "src/climb_beta/labelling/__init__.py": {
-    "mtime": 1794345739.3832538,
+    "mtime": 1796334034.6613972,
     "ast_hash": "0573f04f9ee6485833e5c0ec5d646022",
     "semantic_hash": ""
   },
   "src/climb_beta/labelling/schema.py": {
-    "mtime": 1794345739.36242,
+    "mtime": 1796334034.6623952,
     "ast_hash": "f1c878fecaf2a134c3997975a975c7cb",
     "semantic_hash": ""
   },
   "tests/test_ls_export.py": {
-    "mtime": 1794352220.9021256,
+    "mtime": 1796334034.6999123,
     "ast_hash": "6142b2b935292497dbf502ce63e8430c",
     "semantic_hash": ""
   },
   "labelling/make_config.py": {
-    "mtime": 1794345739.3832538,
+    "mtime": 1796334034.6314476,
     "ast_hash": "0d4fdfc37f0445014e220a0cd8aa34e3",
     "semantic_hash": ""
   },
   "src/climb_beta/labelling/make_config.py": {
-    "mtime": 1794352191.841636,
-    "ast_hash": "8a07fb101a5037f7c5775396817c1a46",
+    "mtime": 1796334034.6623952,
+    "ast_hash": "af4ca3bb529e38cf00aa4fbe0c2913e9",
     "semantic_hash": ""
   },
   "tests/test_ls_config.py": {
-    "mtime": 1794345739.391507,
+    "mtime": 1796334034.698912,
     "ast_hash": "d9559454c8632a89d9cba195f90844d7",
     "semantic_hash": ""
   },
   "tests/test_labelling_compose.py": {
-    "mtime": 1794345739.3899996,
-    "ast_hash": "14860fccb92e5b58b122da43c1564052",
+    "mtime": 1796334047.0413754,
+    "ast_hash": "d3292ef9a84153a6a3c3dc0783326fe2",
     "semantic_hash": ""
   },
   "docs/runbooks/labelling.md": {
-    "mtime": 1794352191.8680427,
-    "ast_hash": "c9b79c1195ff4013276366012ee9f6da",
+    "mtime": 1796334039.3334713,
+    "ast_hash": "529db4018f06944734cbaa723c9a2959",
     "semantic_hash": ""
   },
   "labelling/docker-compose.yml": {
-    "mtime": 1794345739.3797357,
-    "ast_hash": "c2f86e2774b415d3d60dd62cf3018916",
+    "mtime": 1796334039.269999,
+    "ast_hash": "35efc21626e47c96ecf45919d6d6e343",
     "semantic_hash": ""
   },
   "src/climb_beta/train_config.py": {
-    "mtime": 1794345739.3777382,
+    "mtime": 1796334034.6746366,
     "ast_hash": "0251d66345cae28a89323801792b5c69",
     "semantic_hash": ""
   },
   "tests/test_train_detector.py": {
-    "mtime": 1794345739.3899996,
+    "mtime": 1796334034.7091882,
     "ast_hash": "407cddac9948ba45a075290d98593490",
     "semantic_hash": ""
   },
   "train/train_detector.py": {
-    "mtime": 1794345739.394658,
+    "mtime": 1796334034.7136276,
     "ast_hash": "2670ac1b9f7e2830eac9bc1d2072b5ed",
     "semantic_hash": ""
   },
   "train/configs/yolo11n-seg.yaml": {
-    "mtime": 1794345739.3925188,
+    "mtime": 1796334034.7117927,
     "ast_hash": "9930192c0d22ed9519e7119f6607af79",
     "semantic_hash": ""
   },
   "train/configs/yolo11s-seg.yaml": {
-    "mtime": 1794345739.3925188,
+    "mtime": 1796334034.7117927,
     "ast_hash": "e3358c78f9b0edc9d461b9d18f9d917b",
     "semantic_hash": ""
   },
   "src/climb_beta/detect.py": {
-    "mtime": 1794345739.3812432,
+    "mtime": 1796334034.65939,
     "ast_hash": "621e2254d716766b8a5360ffc8271ea3",
     "semantic_hash": ""
   },
   "tests/test_detect.py": {
-    "mtime": 1794345739.3862522,
+    "mtime": 1796334034.689704,
     "ast_hash": "da4eea7560b527acc905e42c6f3fcee9",
     "semantic_hash": ""
   },
   "colour/make_crops.py": {
-    "mtime": 1794345739.3832538,
+    "mtime": 1796334034.590448,
     "ast_hash": "eb332d8e3967834f5c514a99b9172852",
     "semantic_hash": ""
   },
   "src/climb_beta/colour/crops.py": {
-    "mtime": 1794345739.3832538,
+    "mtime": 1796334034.6452208,
     "ast_hash": "d74f89613006f46c3d257dc75b71e071",
     "semantic_hash": ""
   },
   "tests/test_crops.py": {
-    "mtime": 1794345739.3747363,
+    "mtime": 1796334034.689704,
     "ast_hash": "1b970732cef43ce4f43c387807851ea8",
     "semantic_hash": ""
   },
   "colour/train_classifier.py": {
-    "mtime": 1794345739.3737447,
+    "mtime": 1796334034.5915136,
     "ast_hash": "47d05aafc2c0efe46eaa5df0b445f95e",
     "semantic_hash": ""
   },
   "src/climb_beta/colour/classifier.py": {
-    "mtime": 1794345739.3822536,
+    "mtime": 1796334034.6440706,
     "ast_hash": "65603b1d5b011b44e116289b438ce076",
     "semantic_hash": ""
   },
   "tests/test_crop_classifier.py": {
-    "mtime": 1794345739.3899996,
+    "mtime": 1796334034.687836,
     "ast_hash": "771d42b76ce9bf8e8bc3680577994e5c",
     "semantic_hash": ""
   },
   "colour/eval_colour.py": {
-    "mtime": 1794345739.3822536,
+    "mtime": 1796334034.5892158,
     "ast_hash": "c96e5a692ce227de2bf0860a706cc38b",
     "semantic_hash": ""
   },
   "src/climb_beta/metrics/__init__.py": {
-    "mtime": 1794345739.3757381,
+    "mtime": 1796334034.665531,
     "ast_hash": "dec84527c8fa676488b36206e0e8715e",
     "semantic_hash": ""
   },
   "src/climb_beta/metrics/colour.py": {
-    "mtime": 1794345739.3767393,
+    "mtime": 1796334034.6665447,
     "ast_hash": "cdce938d644bbaff0eba6d77ed758887",
     "semantic_hash": ""
   },
   "tests/test_colour_eval.py": {
-    "mtime": 1794345739.3852508,
+    "mtime": 1796334034.6822915,
     "ast_hash": "eddb68bf601baddf5ee885463b8f5342",
     "semantic_hash": ""
   },
   "src/climb_beta/route/__init__.py": {
-    "mtime": 1794345739.3747363,
+    "mtime": 1796334034.6721668,
     "ast_hash": "b1d2029cdc0551dd835bb88e80f3f967",
     "semantic_hash": ""
   },
   "src/climb_beta/route/group.py": {
-    "mtime": 1794346866.0934126,
-    "ast_hash": "fa7ed5489a83572d48eb786ee24a7c00",
+    "mtime": 1796334034.673368,
+    "ast_hash": "13fb041998ae42b54076a5761db6e5f0",
     "semantic_hash": ""
   },
   "tests/test_route_group.py": {
-    "mtime": 1794346939.7414064,
-    "ast_hash": "a0912ce36dce87efdfd6a9ae51e501d5",
+    "mtime": 1796334034.7049122,
+    "ast_hash": "1dc4582386981bb41ea168bc35e4eee4",
     "semantic_hash": ""
   },
   "configs/route.yaml": {
-    "mtime": 1794346866.094924,
-    "ast_hash": "982d3fe95d3c04db4bb3b373fbf3f3b8",
+    "mtime": 1796334034.5942888,
+    "ast_hash": "71c3d4af2dca9d908acf32dac041bda2",
     "semantic_hash": ""
   },
   "route/find_route.py": {
-    "mtime": 1794346562.131681,
-    "ast_hash": "a968387279cbf86a2980a28141296b00",
+    "mtime": 1796334034.63873,
+    "ast_hash": "77a9fdbe37770a0779028db5e3c9c9bc",
     "semantic_hash": ""
   },
   "src/climb_beta/pipeline.py": {
-    "mtime": 1794346919.212945,
-    "ast_hash": "7754fe05ef1cc619d6a776e0a9cc0e3d",
+    "mtime": 1796334034.670951,
+    "ast_hash": "4d09a7c9f7b64961bc8176d80c9991a2",
     "semantic_hash": ""
   },
   "tests/fakes.py": {
-    "mtime": 1794345739.3812432,
+    "mtime": 1796334034.6771648,
     "ast_hash": "9c61441b4c541cbc6cb15e83b774e7ee",
     "semantic_hash": ""
   },
   "tests/test_pipeline.py": {
-    "mtime": 1794346369.9137418,
+    "mtime": 1796334034.7019124,
     "ast_hash": "8cf362be6f59bcacef946ee7f3f5aaed",
     "semantic_hash": ""
   },
   "docs/architecture/architecture-diagram.html": {
-    "mtime": 1794346983.76052,
-    "ast_hash": "e6407e644e95f6503dc2bf2ab16d5553",
+    "mtime": 1796334034.6039586,
+    "ast_hash": "3f181e2c57c2f84ec5b7bf57837ac1ba",
     "semantic_hash": ""
   },
   "src/climb_beta/metrics/detection.py": {
-    "mtime": 1794345739.3787377,
+    "mtime": 1796334034.6665447,
     "ast_hash": "65df594f051f272c0b88849631afba0b",
     "semantic_hash": ""
   },
   "tests/test_detection_metrics.py": {
-    "mtime": 1794345739.386758,
+    "mtime": 1796334034.6927133,
     "ast_hash": "d6c848b557db9bb6b4a4f2748423badb",
     "semantic_hash": ""
   },
   "eval/check_exit_criteria.py": {
-    "mtime": 1794347111.683066,
-    "ast_hash": "8db801e868bb1167e9d52fcf6a2b34ef",
+    "mtime": 1796334034.612473,
+    "ast_hash": "e81519de163493e3e656b7195cc8558a",
     "semantic_hash": ""
   },
   "src/climb_beta/metrics/exit_criteria.py": {
-    "mtime": 1794347111.681559,
-    "ast_hash": "fc6794d918388b60752382881d0dddb6",
+    "mtime": 1796334034.667552,
+    "ast_hash": "8c58f68f764909349f7df0bad50b435c",
     "semantic_hash": ""
   },
   "src/climb_beta/metrics/route.py": {
-    "mtime": 1794345739.3812432,
+    "mtime": 1796334034.6691885,
     "ast_hash": "cb4902d3a9df7147d69d8c371616921a",
     "semantic_hash": ""
   },
   "tests/test_exit_criteria.py": {
-    "mtime": 1794347145.4378228,
-    "ast_hash": "d9b434f6736291571c93e96ce5e72898",
+    "mtime": 1796334034.6958146,
+    "ast_hash": "f88a22e85fe39a27563a08e2a9f94f8b",
     "semantic_hash": ""
   },
   "src/climb_beta/overlay.py": {
-    "mtime": 1794346919.2351723,
-    "ast_hash": "9e86e19e8778dcabbf5b1367b3181d3c",
+    "mtime": 1796334034.6703632,
+    "ast_hash": "e9d2784df5c22fb53e81ee09c1075518",
     "semantic_hash": ""
   },
   "tests/test_overlay.py": {
-    "mtime": 1794345739.386758,
+    "mtime": 1796334034.7009125,
     "ast_hash": "04bda3d7a6943b7414c79428434ea930",
     "semantic_hash": ""
   },
   "app/app.py": {
-    "mtime": 1794346562.1027155,
-    "ast_hash": "41ad9e2ad6694cf84c354daf81d94f93",
+    "mtime": 1796334034.5861838,
+    "ast_hash": "ac4f3a6ad1d1fadd522e88505bf6dfab",
     "semantic_hash": ""
   },
   "app/build_space.py": {
-    "mtime": 1794345739.3797357,
+    "mtime": 1796334034.5870433,
     "ast_hash": "3ac1cf39b110677e007d454e110f8810",
     "semantic_hash": ""
   },
   "src/climb_beta/demo.py": {
-    "mtime": 1794346919.2351723,
-    "ast_hash": "5f07ad98465c9c0099d1534680238282",
+    "mtime": 1796334034.6581888,
+    "ast_hash": "6fe6287371298e87c3cf54bbf539fab6",
     "semantic_hash": ""
   },
   "tests/test_demo.py": {
-    "mtime": 1794346593.6306853,
+    "mtime": 1796334034.689704,
     "ast_hash": "31daacc7b11affdbc1f337f5b981231f",
     "semantic_hash": ""
   },
   "docs/runbooks/deploy-space.md": {
-    "mtime": 1794345739.3757381,
+    "mtime": 1796334034.6105533,
     "ast_hash": "d8c70ee067bd3c17b4da9fe2e4624015",
     "semantic_hash": ""
   },
   "logs/2026-11-10.md": {
-    "mtime": 1794352512.5559754,
+    "mtime": 1796334034.6357222,
     "ast_hash": "75fceef04242d1d2a91aea7d74f97db0",
     "semantic_hash": ""
   },
   "tests/test_colour_tape.py": {
-    "mtime": 1794346159.0760527,
+    "mtime": 1796334034.684666,
     "ast_hash": "c949bcba11d90a17393a79604eb25359",
+    "semantic_hash": ""
+  },
+  "logs/2026-12-03.md": {
+    "mtime": 1796334047.1142366,
+    "ast_hash": "8ce0383b586788d086513747a9c8cdce",
     "semantic_hash": ""
   }
 }
